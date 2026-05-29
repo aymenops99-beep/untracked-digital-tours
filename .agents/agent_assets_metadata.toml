@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "Kg2J6sZjcmQsbPwmsegk1"
+uri = "file://florence-in-bites.tar.gz"
+type = "unspecified"
+title = "Florence in Bites — Full Project"

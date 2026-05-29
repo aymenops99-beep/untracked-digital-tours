@@ -1,0 +1,127 @@
+Build a mobile-first web app called:
+
+“Florence in Bites”
+Core Concept
+
+Florence in Bites is a cinematic, self-guided walking experience in Florence, Italy. The user follows a curated 4-stop street food route while listening to a continuous audio narration that guides them emotionally and contextually between stops.
+
+Unlike a traditional audio tour, the narration is designed so that the user listens while walking toward the next stop, creating anticipation and immersion.
+
+The experience feels like a documentary-style voiceover guiding the user through Florence’s food culture in real time.
+
+Core User Experience
+
+When the user opens the app:
+
+They see a map of Florence with 4 visible stops connected by a walking route.
+A progress indicator shows:
+“Journey Progress: Stop 1 → Stop 4”
+The user taps “Start Journey”.
+The first audio begins immediately.
+The audio narrates:
+the current environment
+cultural and historical context
+and introduces the NEXT stop the user is walking toward
+The user listens continuously while walking through the city.
+Each stop is a waypoint, not the start of the experience.
+When arriving at a stop, it acts as a confirmation point, not a restart point.
+The journey continues seamlessly until the final stop.
+At the end, a completion screen appears:
+“You have completed Florence in Bites”
+Map Behavior
+Display an interactive map of Florence.
+Show exactly 4 stops connected in a walking route.
+Each stop is numbered (1–4).
+The full route is always visible.
+The current stop is highlighted.
+Completed stops are visually marked.
+Future stops remain visible but inactive.
+
+The map is a storytelling layer, not a navigation tool.
+
+Stops (Florence Street Food Journey)
+
+Create exactly 4 stops:
+
+Stop 1
+
+Name: Lampredotto Stand (San Lorenzo District)
+Description: Traditional Florentine street food made from slow-cooked tripe served in bread with salsa verde.
+
+Journey role: Starting point of the narrative.
+
+Audio purpose:
+The audio begins here and immediately introduces the atmosphere of Florence’s working-class food culture while guiding the user toward Stop 2 (Mercato Centrale).
+
+Stop 2
+
+Name: Mercato Centrale
+Description: Historic indoor food market featuring Tuscan ingredients and street food culture.
+
+Audio purpose:
+Narration continues while the user is walking from Stop 1 to Stop 2. It explains the evolution of Florentine food culture and prepares the user for the market experience.
+
+Stop 3
+
+Name: All’Antico Vinaio
+Description: Famous Florentine sandwich shop known for schiacciata bread and Tuscan fillings.
+
+Audio purpose:
+Narration guides the user from traditional food culture into modern, viral food tourism in Florence.
+
+Stop 4
+
+Name: Piazza della Signoria Gelato Stop
+Description: Final stop in a historic square, focusing on artisan gelato and Italian dessert culture.
+
+Audio purpose:
+Final segment of the journey. The narration becomes reflective, guiding the user into the emotional conclusion of the experience.
+
+Audio System (Critical Feature)
+
+Each stop includes ONE continuous audio file per segment.
+
+The audio is designed as a walking narration:
+
+The user plays it at each stop
+The narration continues while the user walks toward the next stop
+It describes:
+surroundings
+food context
+cultural history
+anticipation of next stop
+
+Tone:
+
+cinematic
+immersive
+storytelling-driven
+NOT instructional or tour-guide style
+
+Audio length: 1.5–3 minutes per stop segment.
+
+Progress System
+Show “Stop X of 4”
+Show a progress bar
+Mark completed stops visually
+Always show next stop destination
+Navigation Flow
+User taps “Start Journey”
+Audio begins immediately
+Map centers on current location
+User follows route physically or virtually
+App does NOT pause at stops — it flows continuously
+Stops are checkpoints, not start points
+Design Style
+Minimal, elegant, premium travel experience
+Map is the central visual element
+Clean typography
+Strong focus on storytelling and immersion
+Avoid clutter and excessive text
+The experience should feel cinematic, not functional
+Goal of the Prototype
+
+The goal is to test whether users feel immersed in a continuous storytelling journey through Florence while moving between food stops.
+
+This is not a navigation app.
+This is a location-based cinematic experience system.

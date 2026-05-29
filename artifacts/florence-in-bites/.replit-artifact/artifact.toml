@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Florence in Bites"
+version = "1.0.0"
+id = "artifacts/florence-in-bites"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20525
+
+[services.development]
+run = "pnpm --filter @workspace/florence-in-bites run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/florence-in-bites", "run", "build" ]
+publicDir = "artifacts/florence-in-bites/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20525"
+BASE_PATH = "/"
